@@ -1,0 +1,6 @@
+{
+  "name": "Sainik Sambal — Military Family Support",
+  "description": "AI-powered welfare navigator, pension and healthcare guide, formal application drafter, and crisis support hub for Indian Armed Forces families, veterans, and Veer Naris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
